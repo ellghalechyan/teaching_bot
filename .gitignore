@@ -1,0 +1,12 @@
+.env
+venv/
+
+*.gguf
+
+downloads/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.DS_Store
